@@ -5,3 +5,8 @@
 * i m changing lemon to lime
 * salt
 ## Instructions
+
+## Groceries
+avocado - 1£ each
+lime - 49p each
+salt - 500 g for 50p

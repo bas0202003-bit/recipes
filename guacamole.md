@@ -1,9 +1,9 @@
 # Guacamole
-## Ingeredients
+## Ingredients
 ## Instructions
 * avocado
 * i m changing lemon to lime
-* salt
+* Salt
 ## Instructions
 
 ## Groceries
